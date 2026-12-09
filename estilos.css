@@ -179,6 +179,7 @@ body {
 }
 
 .menu ul a {
+  display: block;
   text-decoration: none;
   font-weight: 500;
   color: var(--negro);
@@ -1022,11 +1023,13 @@ body {
     border-radius: 5px;
     font-size: 22px;
     cursor: pointer;
+    z-index: 2;
   }
 
   .menu {
     display: none;
     width: 100%;
+    text-align: center;
     flex-direction: column;
     align-items: stretch;
     background-color: var(--azul_oscuro);
@@ -1045,10 +1048,12 @@ body {
   .menu li {
     border-bottom: none;
     padding-bottom: 0;
+    border-bottom: 1px var(--blanco) solid;
   }
 
   .menu ul a {
     color: var(--blanco);
+    width: 100%;
   }
 
   .menu .boton {
