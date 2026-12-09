@@ -35,12 +35,6 @@ $(function () {
     $("#flecha3").toggleClass("rotarflecha");
   });
 
-  // FLECHA SUBIR SCROLLTOP
-  $("#flechaSubir").click(function () {
-    $("html, body").animate({ scrollTop: 0 }, 800);
-    return false;
-  });
-
 });
 
 // MODAL DE VIDEO
