@@ -1,0 +1,109 @@
+/* CONTENEDOR CARRUSEL */
+#carousel {
+  max-width: 850px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* CONTENIDO CARRUSEL */
+#slide-container {
+  scroll-snap-type: x mandatory;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 10px;
+  color: var(--negro);
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+#slide-container::-webkit-scrollbar {
+  display: none;
+}
+
+.slide {
+  padding: 35px 25px;
+  scroll-snap-align: center;
+  position: relative;
+  min-width: 100%;
+  text-align: center;
+  background-color: var(--blanco);
+  border: 1px solid var(--gris_borde);
+  border-radius: 15px;
+  box-shadow: var(--sombra);
+}
+
+.slide h3 {
+  font-size: 20px;
+  color: var(--azul_oscuro);
+}
+
+.slide h4 {
+  font-size: 16px;
+  color: var(--azul_oscuro);
+}
+
+/* CONTENEDOR BOTONES */
+.slide-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 10px 10px;
+}
+
+/* FLECHAS */
+.arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--azul_oscuro);
+  color: var(--blanco);
+  text-decoration: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.5s linear;
+}
+
+.arrow:hover {
+  background-color: var(--verde);
+}
+
+/* CONTENEDOR INDICADORES */
+.slide-indicators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+}
+
+.slide-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.slide-indicator:after {
+  content: "";
+  border: 1px solid var(--azul_oscuro);
+  border-radius: 50%;
+  height: 10px;
+  width: 10px;
+  transition: all 0.5s linear;
+}
+
+.slide-indicator.active:after,
+.slide-indicator:hover:after {
+  background-color: var(--verde);
+  border-color: var(--verde);
+}
